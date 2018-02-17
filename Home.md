@@ -1,4 +1,4 @@
-# Autópono
+![](https://github.com/Arlinropin/Autoponos/blob/master/log.png)
 
 Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). 
 
