@@ -8,10 +8,8 @@ Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT).
 3. Julián Murcia Narváez  (jamurcian@unal.edu.co)
 
 
-
 ## Resumen
-Las huertas en casa se han convertido en una solución sostenible y sana para producir sus propios alimentos, libres de plagas y químicos. ademas de agregar un ambiente natural al lugar. Sin embargo, estos cultivos requieren de ciertos cuidados y por la rutina del día a día
-
+Las huertas en casa se han convertido en una solución sostenible y sana para producir sus propios alimentos, libres de plagas y químicos. ademas de agregar un ambiente natural al lugar. Sin embargo, estos cultivos requieren de cuidados, que por la rutina del día a día podríamos pasar en alto. (Necesidad)
 
 Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desde una aplicación movil, ademas de realizar cambios en la iluminación y suministro de nutrientes para las plantas.
 
