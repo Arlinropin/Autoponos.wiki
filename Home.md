@@ -1,8 +1,11 @@
-# Autopono
+### Autopono
 
-Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desde una aplicación movil, ademas de realizar cambios en la iluminación y suministro de nutrientes para las plantas.
+Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). 
 
-Caracteristicas
+
+Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desde una aplicación movil, ademas de realizar cambios en la iluminación y suministro de nutrientes para las plantas.
+
+## Caracteristicas
  
 1. Medir el PH del agua en circulación.
 2. Medir conductividad eléctrica.
