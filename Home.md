@@ -1,14 +1,22 @@
-### Autopono
+# Autópono
 
 Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). 
+
+## Integrantes
+1. Arlin lisette Ropero Infante (alroperoi@unal.edu.co)
+2. Fabio Segura Cano  (segurac@unal.edu.co)
+3. Julián Murcia Narváez  (jamurcian@unal.edu.co)
+
+
+
+## Resumen
+Las huertas en casa se han convertido en una solución sostenible y sana para producir sus propios alimentos, libres de plagas y químicos. ademas de agregar un ambiente natural al lugar. Sin embargo, estos cultivos requieren de ciertos cuidados y por la rutina del día a día
 
 
 Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desde una aplicación movil, ademas de realizar cambios en la iluminación y suministro de nutrientes para las plantas.
 
-## Caracteristicas
- 
-1. Medir el PH del agua en circulación.
-2. Medir conductividad eléctrica.
-3. Medir la temperatura promedio del agua en circulación.
-4. 
-5. Implementar un sistema de iluminación, que permita la sostenibilidad del biosistema, además, de  
+## Características
+
+1. Míde conductividad eléctrica y a partir de la medición, indicara el valor relativo de la cantidad de nutriente en el agua.
+2. realiza inyección de nutrientes por goteo dependiendo del porcentaje de nutrientes disueltos.
+3. Implementar un sistema de iluminación, que permíta la sostenibilidad del biosistema.
