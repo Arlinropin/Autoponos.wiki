@@ -18,3 +18,8 @@ Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desd
 1. Míde conductividad eléctrica y a partir de la medición, indicara el valor relativo de la cantidad de nutriente en el agua.
 2. realiza inyección de nutrientes por goteo dependiendo del porcentaje de nutrientes disueltos.
 3. Implementar un sistema de iluminación, que permíta la sostenibilidad del biosistema.
+
+## Descripción funcional 
+
+![](https://github.com/Arlinropin/Autoponos/blob/master/veggiesapp_agricultura-urbana-bogota_huerto-urbano_hidroponia_cultivos-hidroponicos_huertos-caseros_10.jpg)
+Tomado de [Veggiesapp](http://veggiesapp.com/)
