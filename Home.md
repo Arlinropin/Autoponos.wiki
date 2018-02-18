@@ -1,4 +1,4 @@
-![](https://github.com/Arlinropin/Autoponos/blob/master/log.png)
+![Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT).](https://github.com/Arlinropin/Autoponos/blob/master/logo.png)
 
 Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). 
 
@@ -6,7 +6,6 @@ Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT).
 1. Arlin lisette Ropero Infante (alroperoi@unal.edu.co)
 2. Fabio Segura Cano  (segurac@unal.edu.co)
 3. Julián Murcia Narváez  (jamurcian@unal.edu.co)
-
 
 ## Resumen
 Las huertas en casa se han convertido en una solución sostenible y sana para producir sus propios alimentos, libres de plagas y químicos. ademas de agregar un ambiente natural al lugar. Sin embargo, estos cultivos requieren de cuidados, que por la rutina del día a día podríamos pasar en alto. (Necesidad)
