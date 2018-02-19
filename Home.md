@@ -10,7 +10,7 @@ Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT).
 ## Resumen
 Las huertas en casa se han convertido en una solución sostenible y sana para producir sus propios alimentos, libres de plagas y químicos. ademas de agregar un ambiente natural al lugar. Sin embargo, estos cultivos requieren de cuidados, que por la rutina del día a día podríamos pasar en alto. (Necesidad)
 
-Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desde una aplicación movil, ademas de realizar cambios en la iluminación y suministro de nutrientes para las plantas.
+Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desde una aplicación móvil, ademas de realizar cambios en la iluminación y suministro de nutrientes para las plantas.
 
 ## Características
 
@@ -23,4 +23,4 @@ Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desd
 ![](https://github.com/Arlinropin/Autoponos/blob/master/veggiesapp_agricultura-urbana-bogota_huerto-urbano_hidroponia_cultivos-hidroponicos_huertos-caseros_10.jpg)
 Tomado de [Veggiesapp](http://veggiesapp.com/)
 
-Este sistema permitirá medir el porcentaje de nutrientes disueltos en el agua mediante un electrodo, para saber si las plantas tienen la cantidad necesaria del nutriente para su crecimiento óptimo;
+Este sistema permitirá medir el porcentaje de nutrientes disueltos en el agua mediante un electrodo, para saber si las plantas tienen la cantidad necesaria del nutriente para su crecimiento óptimo; Además de informar la cantidad de agua y nutrientes disponibles para el cambio automático de estas en el circuito.
