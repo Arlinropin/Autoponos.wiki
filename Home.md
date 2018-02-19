@@ -22,3 +22,5 @@ Esté sistema le permitirá visualizar el estado de su cultivo hidropónico desd
 
 ![](https://github.com/Arlinropin/Autoponos/blob/master/veggiesapp_agricultura-urbana-bogota_huerto-urbano_hidroponia_cultivos-hidroponicos_huertos-caseros_10.jpg)
 Tomado de [Veggiesapp](http://veggiesapp.com/)
+
+Este sistema permitirá medir el porcentaje de nutrientes disueltos en el agua mediante un electrodo, para saber si las plantas tienen la cantidad suficiente para su crecimiento óptimo;
