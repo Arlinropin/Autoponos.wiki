@@ -16,6 +16,8 @@ Las huertas en casa se han convertido en una solución sostenible y sana para pr
 2. Realiza inyección de nutrientes por goteo dependiendo del porcentaje de nutrientes disueltos.
 3. Cuenta con un sistema de iluminación que permíte la sostenibilidad del biosistema haciendo que mejore la estética del sistema.
 
+![](https://github.com/Arlinropin/Autoponos/blob/master/AP.png)
+
 ## Descripción funcional 
 
 Este sistema permitirá medir el porcentaje de nutrientes disueltos en el agua mediante un electrodo, para saber si las plantas tienen la cantidad necesaria del nutriente para su crecimiento óptimo; Además de informar la cantidad de agua y nutrientes disponibles para el cambio automático de estas en el circuito. También cuenta con un sistema de iluminación que compensará la falta de luz y proporcionara al montaje un plus decorativo para el hogar. 
