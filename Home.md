@@ -24,3 +24,9 @@ Este sistema permitirá medir el porcentaje de nutrientes disueltos en el agua m
 
 ![](https://github.com/Arlinropin/Autoponos/blob/master/veg.jpg)
 Tomado de [Veggiesapp](http://veggiesapp.com/)
+
+
+## Diagrama funcional de alimentación,sensado y suministro de agua y nutrientes.
+![](https://github.com/Arlinropin/Autoponos/blob/master/Diagrama1.PNG)
+## Diagrama funcional de Iluminación
+![](https://github.com/Arlinropin/Autoponos/blob/master/Diagrama2.PNG)
