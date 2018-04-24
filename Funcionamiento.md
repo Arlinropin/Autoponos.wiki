@@ -16,23 +16,18 @@ Las huertas en casa se han convertido en una solución sostenible y sana para pr
 
 ## Características
 
-1. Míde conductividad eléctrica y a partir de la medición, indicara el valor relativo de la cantidad de nutriente en el agua.
-2. Realiza inyección de nutrientes por goteo dependiendo del porcentaje de nutrientes disueltos.
+1. Indicará el valor relativo de PH, conductividad eléctrica, temperatura, nivel de nutrientes y estado del nivel de agua mediante una app en un dispositivo android. 
+2. Realizará la inyección de nutrientes necesaria para las plantas.
 3. Cuenta con un sistema de iluminación que permíte la sostenibilidad del biosistema haciendo que mejore la estética del sistema.
 
 ![](https://github.com/Arlinropin/Autoponos/blob/master/AP.png)
 
 ## Descripción funcional 
 
-Este sistema permitirá medir el porcentaje de nutrientes disueltos en el agua mediante un electrodo, para saber si las plantas tienen la cantidad necesaria del nutriente para su crecimiento óptimo; Además de informar la cantidad de agua y nutrientes disponibles para el cambio automático de estas en el circuito. También cuenta con un sistema de iluminación que compensará la falta de luz y proporcionara al montaje un plus decorativo para el hogar. 
+Este sistema permitirá medir conductividad eléctrica y PH en el agua, para saber si las plantas tienen la cantidad necesaria del nutriente para su crecimiento óptimo; además de informar la cantidad de agua y nutrientes disponibles para el cambio automático de estas en el circuito. También cuenta con un sistema de iluminación que compensará la falta de luz y proporcionara al montaje un plus decorativo para el hogar. 
 
 ![](https://github.com/Arlinropin/Autoponos/blob/master/veg.jpg)
 Tomado de [Veggiesapp](http://veggiesapp.com/)
-
-### Diagrama funcional de alimentación,sensado y suministro de agua y nutrientes.
-![](https://github.com/Arlinropin/Autoponos/blob/master/Diagrama1.PNG)
-### Diagrama funcional de Iluminación
-![](https://github.com/Arlinropin/Autoponos/blob/master/Diagrama2.PNG)
 
 ### Módulo comunicaciones
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Comunicaciones.png)
