@@ -30,3 +30,4 @@ Este sistema permitirá medir conductividad eléctrica y PH en el agua, para sab
 Tomado de [Veggiesapp](http://veggiesapp.com/)
 
 ### Módulo comunicaciones
+![](https://github.com/Arlinropin/Autoponos/blob/master/Comunicaciones.png)
