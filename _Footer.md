@@ -1,1 +1,0 @@
-[Especificaciones técnicas](https://github.com/Arlinropin/Autoponos/wiki/Especificaciones-t%C3%A9cnicas)
