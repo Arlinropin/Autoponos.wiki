@@ -1,6 +1,10 @@
-![Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT).](https://github.com/Arlinropin/Autoponos/blob/master/logo.png)
+# **_Universidad Nacional de Colombia_**
+## **_Facultad de Ingeniería_**
+### **_Sistemas embebidos_**
 
+***
 # Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). 
+![Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT).](https://github.com/Arlinropin/Autoponos/blob/master/logo.png)
 
 ## Integrantes
 1. Arlin lisette Ropero Infante (alroperoi@unal.edu.co)
