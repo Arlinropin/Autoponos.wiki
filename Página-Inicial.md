@@ -1,6 +1,6 @@
 ![Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT).](https://github.com/Arlinropin/Autoponos/blob/master/logo.png)
 
-Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). 
+# Sistema de Monitoréo y Automatización a cultivos hidropónicos(NFT). 
 
 ## Integrantes
 1. Arlin lisette Ropero Infante (alroperoi@unal.edu.co)
@@ -25,9 +25,9 @@ Este sistema permitirá medir el porcentaje de nutrientes disueltos en el agua m
 ![](https://github.com/Arlinropin/Autoponos/blob/master/veg.jpg)
 Tomado de [Veggiesapp](http://veggiesapp.com/)
 
-## Diagrama funcional de alimentación,sensado y suministro de agua y nutrientes.
+### Diagrama funcional de alimentación,sensado y suministro de agua y nutrientes.
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Diagrama1.PNG)
-## Diagrama funcional de Iluminación
+### Diagrama funcional de Iluminación
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Diagrama2.PNG)
 
 ### Módulo comunicaciones
