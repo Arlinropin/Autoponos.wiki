@@ -1,4 +1,4 @@
-# Autopono
+# Autópono
 
 ![](https://github.com/Arlinropin/Autoponos/blob/master/logo.png)
 
