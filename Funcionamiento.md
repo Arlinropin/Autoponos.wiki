@@ -26,8 +26,7 @@ Las huertas en casa se han convertido en una solución sostenible y sana para pr
 
 Este sistema permitirá medir conductividad eléctrica y PH en el agua, para saber si las plantas tienen la cantidad necesaria del nutriente para su crecimiento óptimo; además de informar la cantidad de agua y nutrientes disponibles para el cambio automático de estas en el circuito. También cuenta con un sistema de iluminación que compensará la falta de luz y proporcionara al montaje un plus decorativo para el hogar. 
 
-![](https://github.com/Arlinropin/Autoponos/blob/master/veg.jpg)
-Tomado de [Veggiesapp](http://veggiesapp.com/)
+![](https://github.com/Arlinropin/Autoponos/blob/master/funcionamiento.png)
 
 ### Módulo comunicaciones
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Comunicaciones.png)
