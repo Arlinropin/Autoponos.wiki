@@ -4,6 +4,16 @@
 ### Sensor PH-4502C- Temperatura y PH
 Sensor de PH. Permite medir el nivel de acidez o alcalinidad de una dilución entregando una señal analógica.
 Es capaz de medir el nivel de PH entre 0 y 14, con una precisión de 0.1. Se debe realizar una calibración previo a su uso.
+![](https://github.com/Arlinropin/Autoponos/blob/master/sensor.PNG)
+
+1. PH Probe Sensor Pinout
+2. TO – Temperature output
+3. DO – 3.3V Output (from ph limit pot)
+4. PO – PH analog output 
+5. Gnd – Gnd for PH probe 
+6. Gnd  – Gnd for board 
+7. VCC – 5V DC
+
 
 Especificaciones:
 * Voltaje: 5V
