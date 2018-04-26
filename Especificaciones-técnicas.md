@@ -19,6 +19,7 @@ Especificaciones:
 * Señal de salida: analógica
 * Potenciómetro para ajuste de ganancia
 * Agujeros de montaje de la placa M3 (4 agujeros)
+![](https://github.com/Arlinropin/Autoponos/blob/master/Ph-mv.jpg)
 
 ## Actuadores
 ### Bomba de agua-xilong xl-3310
