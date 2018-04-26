@@ -4,7 +4,6 @@
 ### Sensor PH-4502C- Temperatura y PH
 Sensor de PH. Permite medir el nivel de acidez o alcalinidad de una dilución entregando una señal analógica.
 Es capaz de medir el nivel de PH entre 0 y 14, con una precisión de 0.1. Se debe realizar una calibración previo a su uso.
-![](https://github.com/Arlinropin/Autoponos/blob/master/Sensor.jpg)
 
 Especificaciones:
 * Voltaje: 5V
@@ -38,8 +37,6 @@ Este método se usará tambien para verificar que el nivel del agua es el óptim
 ## Actuadores
 ### Bomba de agua-xilong xl-3310
 Bomba sumergible compacta y robusta fabricada con material de calidad.
-
-![](https://github.com/Arlinropin/Autoponos/blob/master/motor.jpg)
 
 Especificaciones: 
 - Consumo eléctrico muy reducido.
