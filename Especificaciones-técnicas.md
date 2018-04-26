@@ -27,6 +27,9 @@ El circuito del sensor es:
 ![](https://github.com/Arlinropin/Autoponos/blob/master/ph-meter.png)
 
 ### Sensor de Nivel de tanque y conductividad eléctrica
+
+El sistema de medida que se utilizará será el amperimétirco; el cual, aplica una diferencia potencial conocida (V) a dos electrodos con una distancia conocidad entre ellos y mide la corriente que pasa a través de ellos.
+Como se muestra en la imágen se tendrá dos lineas paralelas microstrip como electrodos para tener la distancia entre ellos fija. 
 ![](https://github.com/Arlinropin/Autoponos/blob/master/electrodo.png)
 
 
