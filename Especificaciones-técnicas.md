@@ -30,6 +30,8 @@ El circuito del sensor es:
 
 El sistema de medida que se utilizará será el amperimétirco; el cual, aplica una diferencia potencial conocida (V) a dos electrodos con una distancia conocidad entre ellos y mide la corriente que pasa a través de ellos.
 Como se muestra en la imágen se tendrá dos lineas paralelas microstrip como electrodos para tener la distancia entre ellos fija. 
+Este método se usará tambien para verificar que el nivel del agua es el óptimo para el funcionamietno del sitema. Por lo que si tenemos una medida coherente de la conductividad, eso para el sistema será un si para enví de confirmación a la app.
+
 ![](https://github.com/Arlinropin/Autoponos/blob/master/electrodo.png)
 
 
