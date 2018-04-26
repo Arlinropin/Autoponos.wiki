@@ -30,3 +30,6 @@ Este sistema permitirá medir conductividad eléctrica y PH en el agua, para sab
 
 ### Módulo comunicaciones
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Comunicaciones.png)
+
+### Módulo PH, Temperatura,Conductividad eléctrica, Nivel tanque, Nivel de nutrientes y control
+![](https://github.com/Arlinropin/Autoponos/blob/master/Tanque.png)
