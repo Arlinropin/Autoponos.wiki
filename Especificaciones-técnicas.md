@@ -61,6 +61,10 @@ Especificaciones:
 - Para agua dulce o salada.
 - Altura Max: 1m.
 - 5 watts de consumo.
+### Iluminación
 
+Se utilizaran LED's de colores rojo y azul para optimizar el cultivo de las plantas, dando un color vivo decorativo al sistema.
+
+![](https://github.com/Arlinropin/Autoponos/blob/master/led_1.jpg)
 
 
