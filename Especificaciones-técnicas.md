@@ -19,6 +19,8 @@ Especificaciones:
 * Señal de salida: analógica
 * Potenciómetro para ajuste de ganancia
 * Agujeros de montaje de la placa M3 (4 agujeros)
+
+La salida del electrodo de pH es Millivolts, y el valor de pH de la relación se muestra de la siguiente manera (25 ℃):
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Ph-mv.jpg)
 
 ## Actuadores
