@@ -26,6 +26,10 @@ La salida del electrodo de pH es Millivolts, y el valor de pH de la relación se
 El circuito del sensor es:
 ![](https://github.com/Arlinropin/Autoponos/blob/master/ph-meter.png)
 
+### Sensor de Nivel de tanque y conductividad eléctrica
+![](https://github.com/Arlinropin/Autoponos/blob/master/electrodo.png)
+
+
 ## Actuadores
 ### Bomba de agua-xilong xl-3310
 Bomba sumergible compacta y robusta fabricada con material de calidad.
@@ -40,4 +44,6 @@ Especificaciones:
 - Para agua dulce o salada.
 - Altura Max: 1m.
 - 5 watts de consumo.
+
+
 
