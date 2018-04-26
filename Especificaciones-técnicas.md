@@ -37,7 +37,7 @@ Este método se usará tambien para verificar que el nivel del agua es el óptim
 
 Los sensores por capacitancia pueden manejar medición de nivel puntual o continua. Usan una sonda para monitorear los cambios de nivel de líquido en el tanque, acondicionando electrónicamente la salida a valores capacitivos y resistivos, que se convierten en señales analógicas. Se ponen dos placas como un capacitor, y el líquido equivaldrá al medio dieléctrico. Debido a que la señal emana solo de cambios de nivel, la acumulación de material en la sonda no tiene efecto. Los recipientes de fluido no conductor pueden indicar sondas dobles o una banda conductora externa. El uso de acero inoxidable como material de la sonda ofrece la sensibilidad adicional que se necesita para medir líquidos que son de propiedades dieléctricas bajas (constante dieléctrica menor de 4). 
 
-
+![](https://github.com/Arlinropin/Autoponos/blob/master/cap.jpeg)
 
 ## Actuadores
 ### Bomba de agua-xilong xl-3310
