@@ -29,7 +29,9 @@ Este sistema permitirá medir conductividad eléctrica y PH en el agua, para sab
 ![](https://github.com/Arlinropin/Autoponos/blob/master/funcionamiento.png)
 
 ### Módulo comunicaciones
+Se tiene un servidor en el que se guardaran los datos del estado del sistema hidropónico, para que la app pueda consultarlos y mostrarselos al usuario.
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Comunicaciones.png)
 
-### Módulo PH, Temperatura,Conductividad eléctrica, Nivel tanque, Nivel de nutrientes y control
+### Módulo PH, Temperatura, Conductividad eléctrica, Nivel tanque, Nivel de nutrientes y control
+Se sensará el estado del agua en el tanque y nutrientes para el control de la alimentación de las plantas.
 ![](https://github.com/Arlinropin/Autoponos/blob/master/Tanque.png)
