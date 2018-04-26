@@ -1,5 +1,37 @@
 # Modulos
 
 ## Sensores
-### Temperatura y PH (Sensor PH-4502C)
+### Sensor PH-4502C- Temperatura y PH
+Sensor de PH. Permite medir el nivel de acidez o alcalinidad de una dilución entregando una señal analógica.
+Es capaz de medir el nivel de PH entre 0 y 14, con una precisión de 0.1. Se debe realizar una calibración previo a su uso.
+![](https://github.com/Arlinropin/Autoponos/blob/master/Sensor.jpg)
+
+Especificaciones:
+* Voltaje: 5V
+* Corriente de trabajo: 5-10mA
+* Rango de medición de PH: 0-14
+* Rango de temperatura de detección: 0-80 °C
+* Tiempo de respuesta: ≤5s
+* Tiempo de sedimentación: ≤60S
+* Temperatura de trabajo: -10 ~ 50 ° (nominal 20 °)
+* Humedad: 95% HR (nominal 65% HR)
+* Dimensiones: 42×32×20 (mm)
+* Señal de salida: analógica
+* Potenciómetro para ajuste de ganancia
+* Agujeros de montaje de la placa M3 (4 agujeros)
+
+## Actuadores
+### Bomba de agua-xilong xl-3310
+Bomba sumergible compacta y robusta fabricada con material de calidad.
+
+![](https://github.com/Arlinropin/Autoponos/blob/master/motor.jpg)
+
+Especificaciones: 
+- Consumo eléctrico muy reducido.
+- Medidas: 7,7x4,5x5,9cm de altura
+- Completamente sumergible.
+- Regulador de caudal para bajar y subir el volumen de agua.
+- Para agua dulce o salada.
+- Altura Max: 1m.
+- 5 watts de consumo.
 
